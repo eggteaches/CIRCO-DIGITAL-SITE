@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Amazing Digital Circus — Quiz</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════
+       BACKGROUND CANVAS — olhos neon animados
+  ═══════════════════════════════════════════ -->
+  <canvas id="eyeCanvas"></canvas>
+
+  <!-- ═══════════════════════════════════════════
+       CONTEÚDO PRINCIPAL
+  ═══════════════════════════════════════════ -->
+  <div class="page-wrapper">
+
+    <!-- Cabeçalho -->
+    <header class="site-header">
+      <div class="header-glow"></div>
+      <h1 class="site-title">
+        <span class="title-the">THE</span>
+        <span class="title-amazing">AMAZING</span>
+        <span class="title-digital">DIGITAL</span>
+        <span class="title-circus">CIRCUS</span>
+      </h1>
+      <p class="site-subtitle">⚡ QUIZ — Teste seus conhecimentos sobre o circo! ⚡</p>
+    </header>
+
+    <!-- Instruções -->
+    <div class="instructions">
+      <p>Clique nos cards para revelar as respostas. Você consegue acertar todos?</p>
+    </div>
+
+    <!-- Grade de Flashcards -->
+    <section class="cards-grid" id="cardsGrid"></section>
+
+    <!-- Rodapé -->
+    <footer class="site-footer">
+      <p>The Amazing Digital Circus © Gooseworx / GLITCH Productions</p>
+    </footer>
+
+  </div>
+
+  <script src="eyes.js"></script>
+  <script src="cards.js"></script>
+</body>
+</html>
